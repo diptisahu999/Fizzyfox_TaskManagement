@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Define custom app access groups here -->
+    <record model="ir.module.category" id="module_category_app_access">
+        <field name="name">App Access</field>
+        <field name="description">Controls access to specific applications.</field>
+        <field name="sequence">10</field>
+    </record>
+</odoo>
