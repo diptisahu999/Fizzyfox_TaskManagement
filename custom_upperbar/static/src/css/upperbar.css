@@ -1,0 +1,731 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   ROONGTA DEVELOPERS - CUSTOM UPPERBAR & PROFILE DROPDOWN
+   Distinct elevated navy/sapphire shade (#11264c / #0c1e3d) with clear separation
+   from the deep midnight sidebar (#07152b).
+   ══════════════════════════════════════════════════════════════════════════ */
+
+/* ── 1. MAIN UPPERBAR NAVBAR ── */
+.o_main_navbar {
+    background: linear-gradient(180deg, #11264c 0%, #0d1e3d 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.13) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.45), inset 0 -1px 0 rgba(255, 255, 255, 0.06) !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    padding: 0 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    position: relative !important;
+    z-index: 100 !important;
+    transition: background-color 0.2s ease !important;
+}
+
+/* ── 2. APP SWITCHER (9-DOT GRID ICON) ── */
+.o_main_navbar .o_menu_toggle {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    border-radius: 8px !important;
+    padding: 6px 10px !important;
+    margin-right: 8px !important;
+    transition: all 0.18s ease !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15) !important;
+}
+
+.o_main_navbar .o_menu_toggle:hover {
+    background: rgba(255, 255, 255, 0.16) !important;
+    border-color: rgba(255, 255, 255, 0.22) !important;
+    transform: translateY(-1px) !important;
+}
+
+.o_main_navbar .o_menu_toggle rect {
+    fill: #f1f5f9 !important;
+    transition: fill 0.15s ease !important;
+}
+
+.o_main_navbar .o_menu_toggle:hover rect {
+    fill: #ffffff !important;
+}
+
+/* ── 3. APP BRAND TITLE (E.G., "Dashboard") ── */
+.o_main_navbar .o_menu_brand {
+    color: #ffffff !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.015em !important;
+    padding: 6px 12px !important;
+    border-radius: 7px !important;
+    text-decoration: none !important;
+    transition: all 0.15s ease !important;
+    display: flex !important;
+    align-items: center !important;
+    background: transparent !important;
+}
+
+.o_main_navbar .o_menu_brand:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+}
+
+/* Breadcrumbs (when inside tasks or subviews) */
+.o_main_navbar .o_navbar_breadcrumbs {
+    color: #cbd5e1 !important;
+    font-size: 13.5px !important;
+    font-weight: 500 !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.o_main_navbar .o_navbar_breadcrumbs .breadcrumb-item {
+    color: #94a3b8 !important;
+}
+
+.o_main_navbar .o_navbar_breadcrumbs .breadcrumb-item a {
+    color: #94a3b8 !important;
+    text-decoration: none !important;
+}
+
+.o_main_navbar .o_navbar_breadcrumbs .breadcrumb-item a:hover {
+    color: #ffffff !important;
+}
+
+.o_main_navbar .o_navbar_breadcrumbs .breadcrumb-item.active {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+/* ── 4. NAVBAR SECTIONS & SUBMENUS (IF PRESENT) ── */
+.o_main_navbar .o_menu_sections .o_nav_entry,
+.o_main_navbar .o_menu_sections .dropdown-toggle {
+    color: #cbd5e1 !important;
+    background: transparent !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    padding: 5px 11px !important;
+    border-radius: 6px !important;
+    transition: all 0.15s ease !important;
+}
+
+.o_main_navbar .o_menu_sections .o_nav_entry:hover,
+.o_main_navbar .o_menu_sections .dropdown-toggle:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+/* ── 5. RIGHT SYSTRAY AREA ── */
+.o_main_navbar .o_menu_systray {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-left: auto !important;
+}
+
+.o_main_navbar .o_menu_systray>* {
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* Systray Buttons (Chat, Clock/Activities, etc.) — all element types */
+.o_main_navbar .o_menu_systray button,
+.o_main_navbar .o_menu_systray a,
+.o_main_navbar .o_menu_systray a.o_nav_entry,
+.o_main_navbar .o_menu_systray .o_mail_systray_item,
+.o_main_navbar .o_menu_systray .o_activity_systray_item,
+.o_main_navbar .o_menu_systray .o_notification_manager,
+.o_main_navbar .o_menu_systray .o_icon_button,
+.o_main_navbar .o_menu_systray [class*="systray"]>button,
+.o_main_navbar .o_menu_systray>li>button,
+.o_main_navbar .o_menu_systray>li>a {
+    color: #cbd5e1 !important;
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    padding: 6px 9px !important;
+    border-radius: 8px !important;
+    transition: all 0.18s ease !important;
+    position: relative !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+.o_main_navbar .o_menu_systray button:hover,
+.o_main_navbar .o_menu_systray button:focus,
+.o_main_navbar .o_menu_systray button:active,
+.o_main_navbar .o_menu_systray a:hover,
+.o_main_navbar .o_menu_systray a:focus,
+.o_main_navbar .o_menu_systray a.o_nav_entry:hover,
+.o_main_navbar .o_menu_systray>li>button:hover,
+.o_main_navbar .o_menu_systray>li>a:hover {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    transform: translateY(-1px) !important;
+}
+
+.o_main_navbar .o_menu_systray i,
+.o_main_navbar .o_menu_systray span.fa {
+    font-size: 14.5px !important;
+}
+
+/* Replace Clock icon with Bell notification icon */
+.o_main_navbar .o_menu_systray .fa-clock-o::before {
+    content: "\f0a2" !important;
+    /* fa-bell-o */
+    font-family: FontAwesome !important;
+}
+
+/* ── 5.1 HIDE COMPANY SWITCHER & MOBILE BURGER MENU ── */
+.o_main_navbar .o_switch_company_menu,
+.o_main_navbar .o_menu_systray .o_switch_company_menu,
+.o_main_navbar .o_mobile_menu_toggle,
+.o_main_navbar .o_burger_menu,
+.o_main_navbar .o_menu_systray:has(.o_mobile_menu_toggle) > *:has(.o_mobile_menu_toggle),
+.o_main_navbar .o_menu_systray .o_mobile_menu_toggle,
+.o_mobile_menu_toggle {
+    display: none !important;
+}
+
+/* Hide any empty systray buttons or placeholders */
+.o_main_navbar .o_menu_systray button:empty {
+    display: none !important;
+}
+
+/* Notification Badges (Blue Pill matching sidebar badges) */
+.o_main_navbar .o_menu_systray .badge,
+.o_main_navbar .o_menu_systray .o_notification_counter {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border-radius: 10px !important;
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    padding: 2px 6px !important;
+    line-height: 1.2 !important;
+    border: none !important;
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.45) !important;
+}
+
+/* ── 6. USER PROFILE NAVBAR BUTTON ── */
+.o_main_navbar .o_user_menu {
+    margin-left: 6px !important;
+}
+
+.o_main_navbar .o_user_menu button,
+.o_main_navbar .o_user_menu .btn,
+.o_main_navbar .o_user_menu .btn-primary,
+.o_main_navbar .o_user_menu .btn-secondary,
+.o_main_navbar .o_user_menu>button,
+.o_main_navbar .o_user_menu>.dropdown-toggle {
+    display: flex !important;
+    align-items: center !important;
+    background: #173567 !important;
+    border: none !important;
+    outline: none !important;
+    border-radius: 8px !important;
+    padding: 4px 11px 4px 6px !important;
+    gap: 8px !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 12.5px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+.o_main_navbar .o_user_menu button:hover,
+.o_main_navbar .o_user_menu button:focus,
+.o_main_navbar .o_user_menu button:active,
+.o_main_navbar .o_user_menu button:focus-visible,
+.o_main_navbar .o_user_menu .btn:hover,
+.o_main_navbar .o_user_menu .btn:focus,
+.o_main_navbar .o_user_menu .btn:active,
+.o_main_navbar .o_user_menu .btn:focus-visible,
+.o_main_navbar .o_user_menu.show button,
+.o_main_navbar .o_user_menu.show .btn {
+    background: #1f4484 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    transform: translateY(-1px) !important;
+}
+
+/* User Avatar inside navbar button */
+.o_main_navbar .o_user_menu .o_avatar,
+.o_main_navbar .o_user_menu .o_user_avatar {
+    width: 25px !important;
+    height: 25px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.35) !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* User Name */
+.o_main_navbar .o_user_menu .oe_topbar_name {
+    display: inline-block !important;
+    color: #ffffff !important;
+    font-size: 12.5px !important;
+    font-weight: 600 !important;
+    max-width: 150px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    vertical-align: middle !important;
+    line-height: normal !important;
+}
+
+/* Hide debug db mark if present */
+.o_main_navbar .o_user_menu .oe_topbar_name mark {
+    display: none !important;
+}
+
+/* Dropdown arrow chevron */
+.o_main_navbar .o_user_menu button::after {
+    content: "\f078" !important;
+    font-family: "FontAwesome" !important;
+    font-size: 9px !important;
+    color: #cbd5e1 !important;
+    margin-left: 2px !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+    display: inline-block !important;
+}
+
+.o_main_navbar .o_user_menu button:hover::after,
+.o_main_navbar .o_user_menu.show button::after {
+    color: #ffffff !important;
+}
+
+/* ── 7. PROFILE DROPDOWN MENU (LUXURY DARK THEME) ── */
+.o_user_menu .dropdown-menu {
+    background: #0d2040 !important;
+    border: 1px solid rgba(255, 255, 255, 0.16) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+    padding: 6px !important;
+    min-width: 220px !important;
+    margin-top: 8px !important;
+    backdrop-filter: blur(14px) !important;
+}
+
+/* Dropdown Items: Shortcuts, My Profile, Logout */
+.o_user_menu .dropdown-menu .dropdown-item {
+    display: flex !important;
+    align-items: center !important;
+    padding: 9px 12px !important;
+    border-radius: 7px !important;
+    color: #e2e8f0 !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    transition: all 0.18s ease !important;
+    margin-bottom: 2px !important;
+    cursor: pointer !important;
+    background: transparent !important;
+}
+
+.o_user_menu .dropdown-menu .dropdown-item:last-child {
+    margin-bottom: 0 !important;
+}
+
+.o_user_menu .dropdown-menu .dropdown-item:hover,
+.o_user_menu .dropdown-menu .dropdown-item:focus {
+    background: #1a3c75 !important;
+    color: #ffffff !important;
+    transform: translateX(3px) !important;
+}
+
+.o_user_menu .dropdown-menu .dropdown-item:active {
+    background: #2563eb !important;
+}
+
+/* Special hover on Logout */
+.o_user_menu .dropdown-menu .dropdown-item[data-menu="logout"]:hover,
+.o_user_menu .dropdown-menu .dropdown-item[data-menu="log_out"]:hover {
+    background: rgba(244, 63, 94, 0.18) !important;
+    color: #fda4af !important;
+}
+
+/* Hide any dividers or other unrequested menu items */
+.o_user_menu .dropdown-menu .dropdown-item:not([data-menu="shortcuts"]):not([data-menu="settings"]):not([data-menu="profile"]):not([data-menu="logout"]):not([data-menu="log_out"]):not([data-menu="install_pwa"]),
+.o_user_menu .dropdown-menu .dropdown-divider {
+    display: none !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   7. CUSTOM BELL NOTIFICATION DROPDOWN (EXACTLY MATCHING 2ND IMAGE)
+   ══════════════════════════════════════════════════════════════════ */
+.o_custom_bell_dropdown {
+    width: 400px !important;
+    max-width: 92vw !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 14px 34px -4px rgba(0, 0, 0, 0.15), 0 4px 10px rgba(0, 0, 0, 0.05) !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+}
+
+.o_bell_dd_header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 10px 14px !important;
+    background: #f8fafc !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.o_bell_dd_title {
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.o_bell_dd_count_pill {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    padding: 2px 8px !important;
+    border-radius: 12px !important;
+}
+
+.o_bell_dd_body {
+    max-height: 420px !important;
+    overflow-y: auto !important;
+    background: #ffffff !important;
+}
+
+/* ── The Notification Card (Matching 2nd Image) ── */
+.o_bell_reminder_card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 10px 14px !important;
+    background: #eef7fa !important; /* Soft cyan/blue background */
+    border-bottom: 1px solid #e2edf2 !important;
+    cursor: pointer !important;
+    transition: background 0.15s ease, transform 0.1s ease !important;
+    user-select: none !important;
+}
+
+.o_bell_reminder_card:last-child {
+    border-bottom: none !important;
+}
+
+.o_bell_reminder_card:hover {
+    background-color: #e2f0f5 !important;
+}
+
+/* 1. Left Blue Unread Dot */
+.o_bell_dot_col {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+}
+
+.o_bell_unread_dot {
+    width: 7px !important;
+    height: 7px !important;
+    border-radius: 50% !important;
+    background-color: #0ea5e9 !important; /* Bright cyan/blue dot */
+    display: block !important;
+}
+
+/* 2. Rounded Square Avatar with Online Badge */
+.o_bell_avatar_col {
+    position: relative !important;
+    flex-shrink: 0 !important;
+}
+
+.o_bell_avatar {
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 8px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 17px !important;
+    position: relative !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12) !important;
+}
+
+.o_bell_online_badge {
+    position: absolute !important;
+    bottom: -2px !important;
+    right: -2px !important;
+    width: 11px !important;
+    height: 11px !important;
+    border-radius: 50% !important;
+    background-color: #22c55e !important; /* Bright green online status */
+    border: 2px solid #ffffff !important;
+}
+
+/* 3. Middle & Right Info Columns */
+.o_bell_info_col {
+    flex: 1 !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+}
+
+/* Top Line: Author Name + Green Circle Badge */
+.o_bell_top_line {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+}
+
+.o_bell_author {
+    font-size: 13.5px !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+}
+
+.o_bell_badge_pill {
+    background-color: #22c55e !important; /* Green badge matching 2nd image */
+    color: #ffffff !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    min-width: 18px !important;
+    height: 18px !important;
+    border-radius: 50% !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 4px !important;
+    flex-shrink: 0 !important;
+}
+
+/* Bottom Line: Message Snippet + Time */
+.o_bell_bot_line {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+}
+
+.o_bell_snippet {
+    font-size: 12px !important;
+    color: #475569 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    flex: 1 !important;
+}
+
+.o_bell_time {
+    font-size: 11px !important;
+    color: #64748b !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+/* Empty State */
+.o_bell_dd_empty {
+    padding: 32px 16px !important;
+    text-align: center !important;
+    color: #64748b !important;
+}
+
+.o_bell_empty_icon {
+    font-size: 32px !important;
+    color: #cbd5e1 !important;
+    margin-bottom: 8px !important;
+}
+
+.o_bell_empty_title {
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    color: #1e293b !important;
+}
+
+.o_bell_empty_subtitle {
+    font-size: 12px !important;
+    color: #94a3b8 !important;
+    margin-top: 2px !important;
+}
+
+/* Dropdown Footer */
+.o_bell_dd_footer {
+    padding: 8px 14px !important;
+    background: #f8fafc !important;
+    border-top: 1px solid #e2e8f0 !important;
+    text-align: center !important;
+}
+
+.o_bell_view_all_link {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #2563eb !important;
+    text-decoration: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+.o_bell_view_all_link:hover {
+    color: #1d4ed8 !important;
+    text-decoration: underline !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════
+   8. MOBILE RESPONSIVE STYLES (FULL PAGE NOTIFICATION & SYSTRAY)
+   ══════════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+    /* Systray dropdown menu container: Full width & full viewport on mobile */
+    .o-mail-systrayFullscreenDropdownMenu,
+    .o_popover:has(.o_custom_bell_dropdown),
+    .o-dropdown--menu:has(.o_custom_bell_dropdown),
+    .dropdown-menu:has(.o_custom_bell_dropdown) {
+        position: fixed !important;
+        top: 50px !important;
+        left: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        width: 100vw !important;
+        max-width: 100vw !important;
+        min-width: 100vw !important;
+        height: calc(100dvh - 50px) !important;
+        height: calc(100vh - 50px) !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+        transform: none !important;
+        z-index: 1050 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        overflow: hidden !important;
+    }
+
+    /* Custom Bell Dropdown Content - Full Page */
+    .o_custom_bell_dropdown,
+    .o-mail-systrayFullscreenDropdownMenu .o_custom_bell_dropdown,
+    .o-dropdown--menu .o_custom_bell_dropdown {
+        position: relative !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 100% !important;
+        height: 100% !important;
+        min-height: 100% !important;
+        max-height: 100% !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+        flex: 1 1 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    /* Header pinned at top */
+    .o_custom_bell_dropdown .o_bell_dd_header {
+        padding: 12px 16px !important;
+        background: #f8fafc !important;
+        border-bottom: 1px solid #e2e8f0 !important;
+        flex-shrink: 0 !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_dd_title {
+        font-size: 15px !important;
+    }
+
+    /* Scrollable body */
+    .o_custom_bell_dropdown .o_bell_dd_body {
+        flex: 1 1 auto !important;
+        max-height: none !important;
+        height: auto !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        background: #ffffff !important;
+    }
+
+    /* Notification items */
+    .o_custom_bell_dropdown .o_bell_reminder_card {
+        padding: 12px 16px !important;
+        gap: 12px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_avatar {
+        width: 38px !important;
+        height: 38px !important;
+        font-size: 17px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_author {
+        font-size: 14px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_snippet {
+        font-size: 12.5px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_time {
+        font-size: 11.5px !important;
+    }
+
+    /* Empty state centered on mobile */
+    .o_custom_bell_dropdown .o_bell_dd_empty {
+        padding: 60px 20px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        flex: 1 !important;
+        text-align: center !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_empty_icon {
+        font-size: 46px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_empty_title {
+        font-size: 16px !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_empty_subtitle {
+        font-size: 13px !important;
+    }
+
+    /* Footer pinned at bottom */
+    .o_custom_bell_dropdown .o_bell_dd_footer {
+        padding: 12px 16px !important;
+        background: #f8fafc !important;
+        border-top: 1px solid #e2e8f0 !important;
+        flex-shrink: 0 !important;
+        margin-top: auto !important;
+    }
+
+    .o_custom_bell_dropdown .o_bell_view_all_link {
+        font-size: 14px !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        padding: 6px 0 !important;
+    }
+
+    /* User Profile menu on mobile */
+    .o_main_navbar .o_user_menu .dropdown-menu {
+        max-width: calc(100vw - 20px) !important;
+        right: 8px !important;
+        left: auto !important;
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="kanban_tag_widget.KanbanTagDropdown" owl="1">
+        <div class="d-inline-block ms-1" t-ref="root">
+            <button class="pd-tag-btn"
+                    style="cursor: pointer; background: transparent; color: #1e293b; border: none; padding: 0; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px;"
+                    t-on-click="toggleDropdown"
+                    title="Add Tag">
+                <span style="display: inline-block; width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 10px solid #1e293b;"/>
+            </button>
+        </div>
+    </t>
+</templates>
