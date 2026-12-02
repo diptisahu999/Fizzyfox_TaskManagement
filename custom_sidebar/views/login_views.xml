@@ -512,9 +512,7 @@
                 /* Hide Log in as superuser button */
                 button[name="redirect"][value="/web/become"],
                 .card.o_database_list button[name="redirect"][value="/web/become"],
-                a[href*="/web/become"],
-                .btn:has([value="/web/become"]),
-                .text-center:has(button[value="/web/become"]) {
+                a[href*="/web/become"] {
                     display: none !important;
                 }
 
